@@ -1,6 +1,6 @@
-# Revenue Forge
+# /gtm
 
-**The `/gtm` skill for Claude: a go-to-market and RevOps workbench.**
+**A go-to-market and RevOps skill for Claude.**
 
 One skill that consolidates and rewrites the useful parts of five open-source GTM skill libraries into a single workbench for revenue operations, sales planning and go-to-market work.
 
@@ -29,8 +29,8 @@ Every module follows the same rules:
 **Claude Code:** copy the repo folder into `~/.claude/skills/gtm/`. Or clone the repo and symlink it:
 
 ```
-git clone https://github.com/sollybear/revenue-forge.git
-ln -s "$PWD/revenue-forge" ~/.claude/skills/gtm
+git clone https://github.com/sollybear/gtm.git
+ln -s "$PWD/gtm" ~/.claude/skills/gtm
 ```
 
 **Claude apps (where skill upload is available):** zip the folder with `SKILL.md` at the top level and upload it as a skill.
