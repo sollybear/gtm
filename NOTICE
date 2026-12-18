@@ -1,0 +1,20 @@
+/gtm skill
+Copyright (c) 2026 sollybear
+
+This work was developed by reviewing and adapting ideas and methods from the
+following open-source projects. Wording has been rewritten; no files are
+copied verbatim. Credit and licences:
+
+- goose-skills, Copyright (c) GooseWorks — MIT License
+  https://github.com/gooseworks-ai/goose-skills
+- gtm-engineer-skills, Copyright (c) onvoyage-ai — MIT License
+  https://github.com/onvoyage-ai/gtm-engineer-skills
+- claude-skills-founder, Copyright (c) Emotix — MIT License
+  https://github.com/emotixco/claude-skills-founder
+- gtm-agents, Copyright (c) 2025 LaunchIQ AI, Inc. — Apache License 2.0
+  https://github.com/gtmagents/gtm-agents
+- oneshot-gtm, Copyright (c) oneshot-agent — MIT License
+  https://github.com/oneshot-agent/oneshot-gtm
+
+references/source-inventory.csv lists file paths and sizes from those
+repositories for reference only.
